@@ -1,5 +1,3 @@
-# Phase 2 — Arrays + Hash Maps
-
 ## 1. Why Phase 2 comes after Big O
 
 Phase 1 introduced how to reason about time and space complexity.
